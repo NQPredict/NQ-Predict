@@ -6,7 +6,9 @@
 
 ## What is NQ PREDICT?
 
-NQ PREDICT is a Windows futures workspace for charting, depth of market, paper trading, prop firm practice, and strategy research. Use the Terminal to follow a dated futures contract and manage a simulated position, then use Journal & Analytics to review what worked.
+NQ PREDICT is a Windows trading workspace for futures, crypto spot, and perpetuals. Use the Terminal for charts, depth of market, and simulated orders. Track your results in Journal & Analytics or manage practice accounts in the Prop Firm Simulator.
+
+[Download v0.2.2 and read the release notes](https://github.com/NQPredict/NQ-Predict/releases/tag/v0.2.2)
 
 ## Get started
 
@@ -26,7 +28,8 @@ You need a Windows x64 PC and internet access for sign-in and activation. Market
 | **Chart tools** | Search 66 built-in indicators, import historical TradingView CSV plots, or add custom JSON formulas that recalculate on new candles. Draw trend lines, channels, shapes, Fibonacci levels, ranges, risk/reward, text, and freehand marks. |
 | **Ultra DOM** | See a tick-by-tick price ladder, best bid and ask, and available resting order sizes. The facelift preview shows the selected paper position at its average entry with a green up arrow for long or a red down arrow for short and the contract count. |
 | **Paper trading** | Run multiple named accounts with separate balances, positions, and fills. Size orders using available equity and simulated day or overnight margin. Place market, limit, stop-market, and stop-limit orders. Move chart limits and exits, see position P&L, and close or reverse from the chart. |
-| **Prop Firm Simulator** | Practice supported Lucid Pro, Flex, Daily, and Direct plans or a Topstep Trading Combine. Review profit targets, loss limits, consistency, and position caps. Follow evaluation progress, simulated funding, virtual payouts, and certificates. |
+| **Crypto & Perps** | Switch from Futures inside the Terminal. Paper trade crypto spot and perpetuals, use size presets and market-capped leverage, manage bracket orders on-chart, and review depth and linked charts. |
+| **Prop Firm Simulator** | Practice Lucid, Topstep, or customizable Vest plans. Vest evaluations advance immediately once a fresh executable quote reaches the net profit target after modeled fees. Track funding, virtual payouts, and certificates. |
 | **Forecasts** | Scan NQ and MNQ candles on an adjustable schedule. Compare ranked models using historical win rate, net P&L, and drawdown, and view pending or confirmed trade setups. Model automation can manage simulated trades in a standard paper account. |
 | **News Intelligence** | Browse market headlines, public economic releases, and the release calendar. Follow scheduled events such as CPI and PCE and see estimated Nasdaq direction and impact when supported. |
 | **Journal & Leaderboard** | Review trade history, notes, win rate, profit factor, and realized equity. Compare paper results and prop simulation results on separate leaderboards. |
